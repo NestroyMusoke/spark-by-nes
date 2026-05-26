@@ -1,0 +1,20 @@
+{
+  "name": "spark-by-nes",
+  "version": "0.0.0",
+  "description": "Newcomer retention layer for Reddit communities.",
+  "main": "index.js",
+  "scripts": {
+    "build": "devvit build",
+    "upload": "devvit upload",
+    "playtest": "devvit playtest"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.24"
+  },
+  "devDependencies": {
+    "typescript": "5.x"
+  },
+  "type": "module",
+  "private": true,
+  "license": "BSD-3-Clause"
+}

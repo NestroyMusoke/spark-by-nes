@@ -1,0 +1,23 @@
+name: spark-by-nes
+version: 1.0.0
+description: Spark detects silent churn events — quality newcomers being ignored — and surfaces them to moderators before they leave forever.
+
+permissions:
+  http:
+    enable: true
+    domains:
+      - api.groq.com
+
+settings:
+  - name: groq_api_key
+    label: 'Groq API Key (free at console.groq.com)'
+    type: string
+    scope: installation
+
+triggers:
+  - PostSubmit
+  - CommentSubmit
+  - AppInstall
+
+schedulerJobs:
+  - name: spark_check
